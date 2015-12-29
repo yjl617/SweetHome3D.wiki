@@ -1,0 +1,11 @@
+sweet home 3d基于swing mvc。
+
+swing说白了，类似winform的form，纯属界面层，mvc模式，swing属于view，加上model层，control层，组成完整的模式。
+
+swing可以基于windowbuilder进行可视化编辑，这点有点类似winform。
+
+暂时写这些吧，具体swing怎么传值给control，control怎么调用model下回再细写下，现在一知半解……
+
+
+
+
